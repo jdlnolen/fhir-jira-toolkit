@@ -312,6 +312,16 @@ project-level concerns.
 - **Repo-map default branch values are advisory.** The skill verifies via
   `git remote show origin` before using them.
 
+## Claude subscription behavior
+
+When the host delegates work to Claude Code, a verified first-party
+subscription route and task permissions are required. An unavailable usage
+meter does not block a bounded authorized attempt. Actual provider limits
+follow the installing user's permitted fallback; paid continuation and API
+fallback are never enabled by this workflow. Account-level paid continuation
+can already be enabled, so a subscription login is not a guarantee of no
+charges. See the [startup and fallback contract](plugins/fhir-jira/skills/fhir-jira-workflow/references/claude-subscription.md).
+
 ## Marketplace layout (for reference)
 
 ```

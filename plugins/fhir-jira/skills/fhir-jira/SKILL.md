@@ -19,6 +19,13 @@ preflight. Do not fetch the ticket or inspect its target repository until the
 running plugin is confirmed current, or the user explicitly accepts an
 unverified version after a lookup failure.
 
+For any Claude worker or review, use the shared
+[subscription startup guidance](../fhir-jira-workflow/references/claude-subscription.md):
+verify the first-party route and permissions, then permit a bounded authorized
+attempt even when remaining-usage telemetry is unknown. Do not add a usage-meter
+gate or infer quota exhaustion from a failed meter query. Preserve any stricter
+explicit project protocol and unresolved trust or host-permission gate.
+
 Key flow:
 
 1. Verify that the running plugin is the latest released version.

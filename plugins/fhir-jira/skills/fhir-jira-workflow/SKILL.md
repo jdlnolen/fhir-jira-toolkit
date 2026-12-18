@@ -78,6 +78,14 @@ Do not treat a failed lookup as proof that the running version is current, and
 do not silently update the plugin. The check is read-only; updating remains a
 separate user-authorized action.
 
+## Claude collaboration and usage
+
+After the version preflight, apply [Claude subscription startup](references/claude-subscription.md)
+when the host selects Claude Code for implementation or review. Verify the
+first-party subscription route and applicable permissions; missing allowance
+or cost telemetry alone does not block a bounded authorized attempt. Keep
+billing safeguards, actual-limit fallback and one implementation owner.
+
 ## Repository resolution
 
 Every ticket targets exactly one of:
