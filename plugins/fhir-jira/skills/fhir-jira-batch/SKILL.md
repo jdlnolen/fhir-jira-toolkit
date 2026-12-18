@@ -15,6 +15,13 @@ preflight. Do not fetch the filter or any ticket until the running plugin is
 confirmed current, or the user explicitly accepts an unverified version after
 a lookup failure.
 
+For any Claude worker or review, use the shared
+[subscription startup guidance](../fhir-jira-workflow/references/claude-subscription.md):
+verify the first-party route and permissions, then permit a bounded authorized
+attempt even when remaining-usage telemetry is unknown. Do not add a usage-meter
+gate or infer quota exhaustion from a failed meter query. Preserve any stricter
+explicit project protocol and unresolved trust or host-permission gate.
+
 The batch may include tickets for FHIR Core, the FHIR Extensions Pack, and
 multiple Implementation Guides. Group tickets by target repository with
 `scripts/resolve_repo.py --group ...`, then run an independent sub-batch for
